@@ -1,0 +1,8 @@
+# Madison F. Von Deylen
+Madison F. Von Deylen is a PhD candidate in Evolution, Ecology, and Organismal Biology at The Ohio State University. Her research examines animal physiology, comparative genomics, evolutionary biology, resource allocation, environmental disturbance, and muscle protein evolution.
+
+- Home: https://madisonfvondeylen.github.io/
+- CV: https://madisonfvondeylen.github.io/files/Curriculum%20Vitae_Von%20Deylen.pdf
+- Publications: https://madisonfvondeylen.github.io/#publications
+- Research: https://madisonfvondeylen.github.io/#research
+- Contact: mailto:vondeylen.12@osu.edu
