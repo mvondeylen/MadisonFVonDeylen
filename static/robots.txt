@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://madisonfvondeylen.github.io/sitemap.xml
+# See /llms.txt for a concise site guide.

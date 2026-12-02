@@ -1,22 +1,34 @@
-# Madison F. Von Deylen — academic website
+# Madison F. Von Deylen — Academic Website
 
-A custom Hugo website for GitHub Pages, using a dark olive and sandstone color palette.
+This repository contains the Hugo source for Madison F. Von Deylen’s academic website. The site is a single-page website with four navigation sections: **Home**, **Publications**, **Teaching**, and **Contact**. The CV is linked from the Home section.
 
-## Website sections
+## Website
 
-The current website has four main navigation items:
+After GitHub Pages deployment, the site will be available at:
 
-- **Home** — includes the About section, research interests, and a link to the curriculum vitae.
-- **Publications** — lists published research.
-- **Teaching** — summarizes teaching appointments and courses.
-- **Contact** — provides contact information and professional links.
+<https://mvondeylen.github.io/MadisonFVonDeylen/>
 
-There are no separate website sections for Research, CV, Working Papers, Awards and Funding, or Recent Presentations. The curriculum vitae is linked from the About section.
+## Repository structure
 
-## Local preview
+- `content/_index.md` — homepage biography content
+- `layouts/index.html` — homepage sections and publication, teaching, and contact content
+- `layouts/partials/` — shared navigation, metadata, and footer
+- `assets/css/style.css` — website styles and color palette
+- `data/papers.yaml` — publication records
+- `data/teaching.yaml` — teaching records
+- `static/files/cv.pdf` — downloadable curriculum vitae
+- `hugo.yaml` — Hugo site configuration
+- `.github/workflows/deploy.yml` — GitHub Actions workflow for GitHub Pages
 
-Install Hugo Extended and run `hugo server` from the website's root directory.
+## Design
 
-## Deployment
+The site uses a dark olive background (`#1c2915`), sandstone headings (`#af9d89`), structural accents (`#727a6b`), light text (`#ede3d9`), and pale borders (`#ccd5c4`). Headings are 30px. The homepage does not include a headshot.
 
-The site is intended for GitHub Pages. Pushes to `main` can trigger deployment through the repository's GitHub Actions workflow.
+## Publishing
+
+1. In the repository, open **Settings → Pages**.
+2. Set **Build and deployment → Source** to **GitHub Actions**.
+3. Push changes to `main`, or run the workflow manually from **Actions**.
+4. Confirm the Hugo build and Pages deployment complete successfully.
+
+The workflow builds the site with Hugo and publishes the generated `public/` directory. The Hugo `baseURL` is configured for this project repository’s GitHub Pages URL.
