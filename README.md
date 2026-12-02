@@ -1,19 +1,22 @@
 # Madison F. Von Deylen — academic website
 
-A lightweight, custom Hugo site for GitHub Pages. The site uses a dark olive and sandstone color palette. Content is maintained in `content/` and `data/`; styling lives in `assets/css/style.css`.
+A custom Hugo website for GitHub Pages, using a dark olive and sandstone color palette.
+
+## Website sections
+
+The current website has four main navigation items:
+
+- **Home** — includes the About section, research interests, and a link to the curriculum vitae.
+- **Publications** — lists published research.
+- **Teaching** — summarizes teaching appointments and courses.
+- **Contact** — provides contact information and professional links.
+
+There are no separate website sections for Research, CV, Working Papers, Awards and Funding, or Recent Presentations. The curriculum vitae is linked from the About section.
 
 ## Local preview
 
-Install Hugo Extended (0.147.0 or later) and run `hugo server -D` from this directory.
+Install Hugo Extended and run `hugo server` from the website's root directory.
 
-## Updating content
+## Deployment
 
-- Homepage biography: `content/_index.md`
-- Publications: `data/papers.yaml`
-- Working papers: `data/working-papers.yaml`
-- Teaching: `data/teaching.yaml`
-- Awards and funding: `data/awards.yaml`
-- Presentations: `data/talks.yaml`
-- CV: replace `static/files/cv.pdf`
-
-The site is configured with `params.mysite.credit: false` and `params.mysite.discovery: false`. Changes pushed to `main` can trigger the configured GitHub Pages deployment workflow.
+The site is intended for GitHub Pages. Pushes to `main` can trigger deployment through the repository's GitHub Actions workflow.
